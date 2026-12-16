@@ -1,4 +1,4 @@
-# GroupFi
+# Spenit
 
 A campus-centric intelligent finance management
 platform designed for Woxsen University students.
