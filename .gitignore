@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Machine learning
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local development tools
+.github/modernize/
